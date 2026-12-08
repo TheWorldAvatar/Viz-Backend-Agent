@@ -1,5 +1,8 @@
 # Change Log
 
+# 1.73.4
+- Bump dependenecies
+
 # 1.73.3
 - Return id for conditional format presets
 - Added missing datatypes in settings shacl
